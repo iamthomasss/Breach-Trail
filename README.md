@@ -155,6 +155,8 @@ This project involves a two part solution that will extract process lists, netwo
 
 ## Screenshots of project
 
+### Memory Analysis with Bash Script
+
 ### Input the filename for analysis. Concurrently, vol2 and vol3 will verifiy if it's a valid memory dump. 
 <img src="https://i.imgur.com/8ugkGRX.png" height="80%" width="80%" />
 <br />
@@ -221,3 +223,34 @@ This project involves a two part solution that will extract process lists, netwo
 <br />
 
 
+### HDD & Memory File Carving with Bash Script
+
+### Check if the script is run as root and input the target file once verified
+<img src="https://i.imgur.com/ZTiCSSy.png" height="80%" width="80%" />
+<br />
+<br />
+
+### Check if software are updated and if there's any missing tools 
+<img src="https://i.imgur.com/w9ZMYH3.png" height="80%" width="80%" />
+<br />
+<br />
+
+### Running of the tools (binwalk, bulk_extractor and foremost)
+<img src="https://i.imgur.com/tm2pZIR.png" height="80%" width="80%" />
+<br />
+<br />
+
+### Arching all outputs and compress into a zip file
+<img src="https://i.imgur.com/kIlrYUt.png" height="80%" width="80%" />
+<br />
+<br /> 
+
+### Example fo Report detailing the time, list and number of files carved using dedicated tools
+<img src="https://i.imgur.com/zTt95YU.png" height="80%" width="80%" />
+<br />
+<br />
+
+### Example of zip file
+<img src="https://i.imgur.com/DIozFBL.png" height="80%" width="80%" />
+<br />
+<br />
